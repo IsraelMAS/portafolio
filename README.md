@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hola, soy Jose Esteban Gallegos Aliaga
+# 👋 Hola, soy Israel Moisés Angulo Salas
 
 ### Senior Data Engineer · Azure · Databricks · 6+ años construyendo plataformas de datos
 
@@ -23,8 +23,8 @@ Mi enfoque: **plataformas production-ready** con calidad de datos automatizada, 
 
 ```
 📍 [Lima, Perú]
-📧 [jgallegosa@uni.pe]
-🔗 https://www.linkedin.com/in/jose-esteban-gallegos-aliaga-7a22801b4/
+📧 [israel.angulo.salas4@gmail.com]
+🔗 https://www.linkedin.com/in/israel-angulo-salas-9b7781299/
 ```
 
 ---

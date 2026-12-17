@@ -17,7 +17,7 @@
 
 ## 🏗️ Sobre mí
 
-Ingeniero de datos senior con **6+ años de experiencia** diseñando y construyendo plataformas de datos en **Microsoft Azure**. Especializado en arquitecturas **Lakehouse**, pipelines de datos a escala (batch + streaming), gobierno de datos y optimización de costos.
+Ingeniero de datos senior con **3+ años de experiencia** diseñando y construyendo plataformas de datos en **Microsoft Azure**. Especializado en arquitecturas **Lakehouse**, pipelines de datos a escala (batch + streaming), gobierno de datos y optimización de costos.
 
 Mi enfoque: **plataformas production-ready** con calidad de datos automatizada, CI/CD y gobernanza desde el día uno. No solo conozco las herramientas — entiendo cuándo y por qué usar cada una para generar valor real al negocio.
 

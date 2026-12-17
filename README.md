@@ -37,24 +37,36 @@ Mi enfoque: pipelines **ordenados, con validaciones de calidad y fáciles de man
 
 ### Servicios de datos
 
-| Categoría | Tecnologías | Dónde lo uso |
-|-----------|-------------|--------------|
-| **Orquestación e ingesta** | Azure Data Factory (pipelines, cargas incrementales, triggers programados) | Trabajo (MATT) |
-| **Procesamiento** | Azure Databricks, PySpark, Delta Lake, Jobs programados, arquitectura medallion | Trabajo (MATT) |
-| **Almacenamiento** | ADLS Gen2, Azure SQL Database | Trabajo (MATT) |
-| **AWS** | S3, Glue, Athena | Trabajo (MATT) |
-| **Bases de datos** | SQL Server (T-SQL, procedimientos almacenados), MySQL, Oracle SQL | Trabajo y CIBERTEC |
-| **Modelado y BI** | Modelo relacional y dimensional (estrella), Power BI | Trabajo (MATT) |
-| **IA generativa** | Azure OpenAI con Python (clasificación y resumen de incidencias), RAG | Trabajo (prototipos) |
+| Categoría | Tecnologías | Nivel |
+|-----------|-------------|-------|
+| **Orquestación e ingesta** | Azure Data Factory (pipelines, cargas incrementales, triggers, parametrización, linked services) | ⭐⭐⭐⭐ |
+| **Procesamiento** | Azure Databricks (PySpark, Delta Lake, Jobs programados, arquitectura medallion) | ⭐⭐⭐⭐ |
+| **Almacenamiento** | ADLS Gen2 (capas bronze / silver / gold), Azure SQL Database | ⭐⭐⭐⭐ |
+| **Bases de datos** | SQL Server (T-SQL, procedimientos almacenados), MySQL, Oracle SQL | ⭐⭐⭐⭐⭐ |
+| **Modelado y BI** | Modelo relacional y dimensional (esquema estrella), Power BI | ⭐⭐⭐⭐ |
+| **AWS** | S3, Glue, Athena | ⭐⭐⭐ |
+| **IA generativa** | Azure OpenAI con Python (clasificación y resumen), RAG | ⭐⭐⭐ |
 
-### Lenguajes y herramientas
+> ⭐⭐⭐⭐⭐ uso diario y autónomo · ⭐⭐⭐⭐ uso frecuente en producción · ⭐⭐⭐ proyectos y prototipos
+
+### Herramientas y buenas prácticas
 
 | Categoría | Herramientas |
 |-----------|-------------|
-| **Lenguajes** | Python, PySpark, SQL (T-SQL / Spark SQL), Java, C# |
+| **Calidad de datos** | Validaciones en pipelines: nulos, duplicados, rangos, reglas de negocio, tablas de cuarentena |
 | **Control de versiones** | Git, GitHub |
 | **Contenedores** | Docker |
-| **Calidad de datos** | Validaciones en pipelines (nulos, duplicados, reglas de negocio) |
+| **Desarrollo backend** | Java (Spring Boot), C# (ASP.NET Core), APIs REST |
+
+### Lenguajes
+
+```text
+SQL (T-SQL / Spark SQL)  ████████████████████████████████░░░░  90%
+Python / PySpark         ██████████████████████████████░░░░░░  85%
+Power BI (DAX básico)    ██████████████████████████░░░░░░░░░░  75%
+Java / C#                ███████████████████████░░░░░░░░░░░░░  65%
+AWS (Glue / Athena)      █████████████████████░░░░░░░░░░░░░░░  60%
+```
 
 ---
 

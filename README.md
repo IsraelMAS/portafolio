@@ -1,15 +1,17 @@
 <div align="center">
 
-# 👋 Hola, soy Israel Moisés Angulo Salas
+# 👋 Hola, soy Israel Angulo Salas
 
-### Senior Data Engineer · Azure · Databricks · 3+ años construyendo plataformas de datos
+### Data Engineer · Azure Databricks · Data Factory · PySpark · SQL · Power BI
 
 [![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com)
 [![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)](https://databricks.com)
-[![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://spark.apache.org)
+[![Spark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)](https://spark.apache.org)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](#)
+[![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](#)
 [![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=for-the-badge&logo=delta&logoColor=white)](https://delta.io)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com)
+[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com)
 
 </div>
 
@@ -17,13 +19,15 @@
 
 ## 🏗️ Sobre mí
 
-Ingeniero de datos senior con **3+ años de experiencia** diseñando y construyendo plataformas de datos en **Microsoft Azure**. Especializado en arquitecturas **Lakehouse**, pipelines de datos a escala (batch + streaming), gobierno de datos y optimización de costos.
+**Data Engineer** con **+3 años de experiencia** en **MATT Ingeniería S.A.C.** (desde febrero de 2023), donde construyo y mantengo los procesos de datos de la empresa en **Microsoft Azure**: ingesta con **Azure Data Factory**, transformación con **Azure Databricks (PySpark + Delta Lake)** en arquitectura **medallion** y modelos de datos para reportes en **Power BI**.
 
-Mi enfoque: **plataformas production-ready** con calidad de datos automatizada, CI/CD y gobernanza desde el día uno. No solo conozco las herramientas — entiendo cuándo y por qué usar cada una para generar valor real al negocio.
+Soy **egresado técnico de Computación e Informática (CIBERTEC)** y tengo base de desarrollo backend (Java, C#, SQL), lo que me ayuda a integrar datos desde aplicaciones y bases transaccionales.
+
+Mi enfoque: pipelines **ordenados, con validaciones de calidad y fáciles de mantener**, que entreguen datos confiables al negocio.
 
 ```
-📍 [Lima, Perú]
-📧 [israel.angulo.salas4@gmail.com]
+📍 Lima, Perú
+📧 israel.angulo.salas4@gmail.com
 🔗 https://www.linkedin.com/in/israel-angulo-salas-9b7781299/
 ```
 
@@ -31,122 +35,96 @@ Mi enfoque: **plataformas production-ready** con calidad de datos automatizada, 
 
 ## 🎯 Stack Técnico
 
-### Core Azure Data Services
+### Servicios de datos
 
-| Categoría | Servicios | Nivel |
-|-----------|-----------|-------|
-| **Procesamiento** | Azure Databricks (Delta Lake, DLT, Unity Catalog, Photon), Synapse Analytics (Dedicated + Serverless + Spark Pools) | ⭐⭐⭐⭐⭐ |
-| **Orquestación** | Azure Data Factory (pipelines complejos, triggers, parametrización, linked services, SSIS IR) | ⭐⭐⭐⭐⭐ |
-| **Almacenamiento** | ADLS Gen2 (estructura medallion, ACLs, lifecycle), Blob Storage, Azure SQL Database | ⭐⭐⭐⭐⭐ |
-| **Streaming** | Azure Event Hubs, Stream Analytics, Databricks Structured Streaming | ⭐⭐⭐⭐ |
-| **BI & Serving** | Power BI (DirectQuery, Import, modelos semánticos), Databricks SQL Dashboards | ⭐⭐⭐⭐ |
-| **Gobierno** | Microsoft Purview, Unity Catalog, Great Expectations, dbt tests | ⭐⭐⭐⭐⭐ |
-| **Bases de datos** | Azure SQL Database, SQL Managed Instance, Cosmos DB (document model) | ⭐⭐⭐⭐ |
+| Categoría | Tecnologías | Dónde lo uso |
+|-----------|-------------|--------------|
+| **Orquestación e ingesta** | Azure Data Factory (pipelines, cargas incrementales, triggers programados) | Trabajo (MATT) |
+| **Procesamiento** | Azure Databricks, PySpark, Delta Lake, Jobs programados, arquitectura medallion | Trabajo (MATT) |
+| **Almacenamiento** | ADLS Gen2, Azure SQL Database | Trabajo (MATT) |
+| **AWS** | S3, Glue, Athena | Trabajo (MATT) |
+| **Bases de datos** | SQL Server (T-SQL, procedimientos almacenados), MySQL, Oracle SQL | Trabajo y CIBERTEC |
+| **Modelado y BI** | Modelo relacional y dimensional (estrella), Power BI | Trabajo (MATT) |
+| **IA generativa** | Azure OpenAI con Python (clasificación y resumen de incidencias), RAG | Trabajo (prototipos) |
 
-### DevOps, Seguridad & Infraestructura
+### Lenguajes y herramientas
 
 | Categoría | Herramientas |
 |-----------|-------------|
-| **CI/CD** | Azure DevOps (YAML pipelines, Repos, Boards, Artifacts), GitHub Actions |
-| **IaC** | Terraform (azurerm provider), Bicep, ARM Templates, Databricks Asset Bundles |
-| **Seguridad** | Azure AD (Entra ID), Key Vault, Managed Identity, Private Endpoints, VNet injection, RBAC |
-| **Monitoreo** | Azure Monitor, Application Insights, Log Analytics (KQL), Databricks System Tables |
-| **Contenedores** | Azure Kubernetes Service (AKS) para Apache Airflow, Docker |
-| **Code** | Python, PySpark, SQL (T-SQL, Spark SQL), Bash, dbt-databricks, dbt-synapse |
+| **Lenguajes** | Python, PySpark, SQL (T-SQL / Spark SQL), Java, C# |
+| **Control de versiones** | Git, GitHub |
+| **Contenedores** | Docker |
+| **Calidad de datos** | Validaciones en pipelines (nulos, duplicados, reglas de negocio) |
 
-### Lenguajes & Frameworks
+---
 
-```text
-Python/PySpark  ████████████████████████████████████  95%
-SQL (T-SQL/SparkSQL) ██████████████████████████████████  90%
-Terraform/Bicep  ████████████████████████████░░░░░░  80%
-dbt              ████████████████████████░░░░░░░░░░  70%
-KQL (Log Analytics) ██████████████████████░░░░░░░░░░  65%
-Scala/Java       ████████████████░░░░░░░░░░░░░░░░░  45%
+## 💼 Experiencia
+
+### Data Engineer – Azure Databricks & Data Factory · MATT Ingeniería S.A.C.
+*Feb 2023 – Actualidad · Lima, Perú (híbrido)*
+
+- Pipelines de ingesta con **Azure Data Factory** desde **SQL Server y MySQL** hacia **ADLS Gen2**, con cargas incrementales diarias de ~15 tablas.
+- Transformación de datos en **Azure Databricks** (Python, **PySpark**, **Delta Lake**) con arquitectura **medallion** (bronze / silver / gold) y Jobs programados.
+- Modelos relacionales y dimensionales (**esquema estrella**) en **Azure SQL Database** como base de reportes e indicadores en **Power BI**.
+- Optimización de cargas y consultas, **procedimientos almacenados en T-SQL** y validaciones de calidad en los pipelines.
+- Integración de datos en **AWS (S3, Glue, Athena)** y prototipos de **IA generativa con Azure OpenAI** y Python para clasificar y resumir incidencias.
+
+---
+
+## 🚀 Proyectos de práctica
+
+> Proyectos personales con **datos de ejemplo**, para mostrar lo que aplico en mi trabajo. No contienen código ni datos de la empresa.
+
+### 📂 [01 — Lakehouse Medallion en Azure](./projects/01-lakehouse-medallion/)
+> **Pipeline de punta a punta con ADF + Databricks + Delta Lake**
+
+Ingesta desde una base SQL hacia ADLS Gen2 con Azure Data Factory, transformación por capas bronze / silver / gold con PySpark y Delta Lake, y un modelo estrella listo para Power BI.
+
+**Stack:** `Azure Data Factory` `Azure Databricks` `PySpark` `Delta Lake` `ADLS Gen2` `Power BI`
+
+---
+
+### 📂 [02 — Procesamiento de eventos casi en tiempo real](./projects/02-realtime-analytics/)
+> **Ejemplo de streaming con detección simple de anomalías**
+
+Lectura de eventos en streaming, agregaciones por ventana de tiempo y marcado de valores fuera de rango.
+
+**Stack:** `Databricks Structured Streaming` `PySpark` `Delta Lake` `Python`
+
+---
+
+### 📂 [03 — Validaciones de calidad de datos](./projects/03-data-quality-framework/)
+> **Reglas reutilizables por capa y tabla de cuarentena**
+
+Funciones de validación (nulos, duplicados, rangos y reglas de negocio) aplicadas en cada capa, con los registros rechazados enviados a una tabla de cuarentena y un resumen de calidad por carga.
+
+**Stack:** `PySpark` `Delta Lake` `pytest` `Power BI`
+
+---
+
+## 🎓 Formación
+
+```
+2025 - 2026  │  Computación e Informática — CIBERTEC
+              │  Egresado técnico
+              │  Certificaciones modulares: Gestión de Base de Datos,
+              │  Algoritmos y Lógica Computacional, Back End, Front End
 ```
 
 ---
-
-
-## 🚀 Proyectos Destacados
-
-### 📂 [01 — Lakehouse Medallion Architecture](./projects/01-lakehouse-medallion/)
-> **Arquitectura Lakehouse completa en Azure con Databricks + Delta Lake + ADF**
-
-Pipeline end-to-end con capas Bronze/Silver/Gold sobre ADLS Gen2. Ingesta multi-fuente con ADF, transformaciones con Delta Live Tables, gobierno con Unity Catalog y visualización en Power BI.
-
-| Métrica | Valor |
-|---------|-------|
-| Volumen procesado | 2 TB/día, 50M registros |
-| Latencia E2E | < 15 minutos (near-real-time) |
-| Uptime | 99.95% en 6 meses |
-| Costo mensual | ~$4,200 optimizado |
-
-**Stack:** `Azure Databricks` `ADLS Gen2` `ADF` `Delta Lake` `Unity Catalog` `Event Hubs` `Power BI` `Terraform` `Azure DevOps`
-
----
-
-### 📂 [02 — Real-time Analytics Pipeline](./projects/02-realtime-analytics/)
-> **Pipeline de streaming para detección de anomalías con Event Hubs + Stream Analytics + Synapse**
-
-Procesamiento en tiempo real de transacciones financieras para detección de fraude. Arquitectura 100% Azure nativa sin Databricks, con modelo de scoring en Azure ML y dashboards en Power BI DirectQuery.
-
-| Métrica | Valor |
-|---------|-------|
-| Throughput | 80M transacciones/día |
-| Latencia de detección | < 30 segundos |
-| Fraude prevenido (Q1) | $890,000 USD |
-| Falsos positivos | 8% (vs 35% anterior) |
-
-**Stack:** `Event Hubs` `Stream Analytics` `Synapse Dedicated` `Azure ML` `ADLS Gen2` `ADF` `SSIS` `Power BI` `Purview`
-
----
-
-### 📂 [03 — Automated Data Quality Framework](./projects/03-data-quality-framework/)
-> **Framework de calidad de datos con Great Expectations + DLT Expectations + Azure Monitor**
-
-Framework reutilizable de validación de datos en múltiples capas del pipeline (Bronze, Silver, Gold). Incluye alertas automáticas, dashboard de métricas de calidad y tabla de cuarentena para registros rechazados.
-
-| Métrica | Valor |
-|---------|-------|
-| Reglas de validación | 120+ expectations |
-| Cobertura | 100% de tablas Gold |
-| Registros rechazados detectados | ~2.3% del volumen diario |
-| Tiempo de resolución de incidentes | De 48hrs a 2hrs |
-
-**Stack:** `Great Expectations` `Databricks DLT` `Azure Monitor` `Log Analytics` `Power BI` `pytest` `Azure DevOps`
-
----
-
-## 📊 Experiencia Profesional (Resumen)
-
-```
-2024 - Presente  │  Senior Data Engineer @ [Bctecnologia]
-                  │  Arquitectura Lakehouse, Databricks, 
-                  │  ADF, Unity Catalog, liderazgo técnico
-                  │
-2023 - 2024      │  Senior Data Engineer @ [Prediqt Data]
-                  │  Synapse Analytics, SSIS migration,
-                  │  pipelines batch + streaming
-                  │
-2020 - 2023      │  Data Engineer  @ [Santander Consumer]
-                  │  ETL con SSIS, SQL Server, 
-                  │  primeros proyectos en Azure
-```
-
 
 ## 📫 Contacto
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jose-esteban-gallegos-aliaga-7a22801b4/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:JGALLEGOSA@UNI.PE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josegallegosa/portafolio)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/israel-angulo-salas-9b7781299/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:israel.angulo.salas4@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IsraelMAS/portafolio)
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>⚡ "No solo construyo pipelines — construyo plataformas de datos confiables, gobernadas y eficientes en costo que generan valor medible para el negocio."</sub>
+  <sub>⚡ "Datos bien cargados, bien validados y listos para que el negocio tome decisiones."</sub>
 </div>
